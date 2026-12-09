@@ -36,6 +36,9 @@
     },
     "homepage": "https://github.com/microsoft/accessibility-insights-action#readme",
     "packageManager": "yarn@3.4.1",
+    "engines": {
+        "node": ">=24"
+    },
     "devDependencies": {
         "@types/express": "^5.0.6",
         "@types/jest": "^30.0.0",

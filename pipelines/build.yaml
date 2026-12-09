@@ -57,8 +57,8 @@ extends:
                     steps:
                         - task: NodeTool@0
                           inputs:
-                              versionSpec: '20.x'
-                          displayName: Use Node 20.x
+                              versionSpec: '24.x'
+                          displayName: Use Node 24.x
 
                         - task: AzureCLI@2
                           displayName: Mint feed access token from managed identity
@@ -152,8 +152,8 @@ extends:
                     steps:
                         - task: NodeTool@0
                           inputs:
-                              versionSpec: '20.x'
-                          displayName: Use Node 20.x
+                              versionSpec: '24.x'
+                          displayName: Use Node 24.x
 
                         - task: AzureCLI@2
                           displayName: Mint feed access token from managed identity
