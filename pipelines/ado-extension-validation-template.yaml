@@ -43,10 +43,10 @@ jobs:
                 artifactName: 'accessibility-reports-case-fail-6'
                 condition: succeededOrFailed()
       steps:
-          - task: NodeTool@0
+          - task: UseNode@1
             inputs:
-                versionSpec: '24.x'
-            displayName: Use Node 24.x
+                version: '26.x'
+            displayName: Use Node.js 26 for scripts
 
           # reused by all "url" cases
           - script: npx serve "$(System.DefaultWorkingDirectory)/dev/website-root" -l 5858 &
