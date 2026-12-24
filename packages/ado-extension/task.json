@@ -228,9 +228,9 @@
         }
     ],
     "execution": {
-        "Node20_1": {
+        "Node24": {
             "target": "index.js"
         }
     },
-    "minimumAgentVersion": "2.206.1"
+    "minimumAgentVersion": "4.265.1"
 }
