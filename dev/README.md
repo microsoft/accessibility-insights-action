@@ -18,7 +18,7 @@ To make a change, you can follow these steps:
 
 1. Clone the repository. If you would like to [deploy a staging Azure extension](#deploy-a-staging-azure-extension), maintainers will need to create branches off of the main repository.
 
-2. Run `yarn install`. This project requires Node 20.
+2. Use Node.js 26 LTS and run `yarn install`.
 
 3. Make your code change.
 
@@ -34,6 +34,8 @@ To make a change, you can follow these steps:
 6. Push your changes to GitHub.
 
 7. Create a pull request. If your branch is on the main repository, the pull request build should run your implementation against the test files in `website-root`.
+
+The GitHub Actions workflow and Azure Pipelines build and validation scripts use Node.js 26. This does not change the Azure Pipelines task runner: the published extension uses the agent's `Node24` handler and requires agent 4.265.1 or later. Azure Pipelines does not yet provide a `Node26` task handler.
 
 ## Test the Azure extension
 
