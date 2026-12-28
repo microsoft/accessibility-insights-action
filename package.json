@@ -45,7 +45,7 @@
         "@types/lodash": "^4.17.24",
         "@types/marked": "^6.0.0",
         "@types/marked-terminal": "^6.1.1",
-        "@types/node": "^26",
+        "@types/node": "^24",
         "@types/normalize-path": "^3.0.2",
         "@types/puppeteer-core": "^7.0.4",
         "@types/serve-static": "^2.2.0",
