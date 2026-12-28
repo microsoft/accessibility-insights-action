@@ -10,7 +10,7 @@ import { TempDirCreator } from './temp-dir-creator';
 
 describe(TempDirCreator, () => {
     describe('createTempDirSync', () => {
-        const stubPath = { sep: 'SEP' } as unknown as typeof path;
+        const stubPath = { sep: 'SEP' } as typeof path;
         let mockFs: IMock<typeof fs>;
         let testSubject: TempDirCreator;
 
