@@ -126,7 +126,7 @@
         "moment": "^2.31.0",
         "css-what@^6.0.1": "^8.1.0",
         "css-what@^6.1.0": "^8.1.0",
-        "@grpc/grpc-js": "^1.14.5",
+        "@grpc/grpc-js": "^1.14.6",
         "@opentelemetry/instrumentation-http": "0.222.0",
         "@opentelemetry/instrumentation-http/@opentelemetry/core": "2.11.0",
         "@opentelemetry/instrumentation-pg/@opentelemetry/core": "2.11.0",
